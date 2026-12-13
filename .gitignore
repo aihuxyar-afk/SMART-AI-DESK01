@@ -1,0 +1,46 @@
+# Dependencies & Build Outputs
+node_modules/
+build/
+dist/
+coverage/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Local Databases & User Uploads
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+uploads/
+logs/
+*.log
+
+# Legacy Python Workspace (Removed — Never Re-Commit)
+smart_ai_desk/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Mobile & Desktop Packaging Build Outputs
+android/app/build/
+android/build/
+ios/App/build/
+src-tauri/target/
+
+# Publicly Exposed Internal Artifacts (Never Serve)
+public/assets/aistudio/
+
+# OS & IDE Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+release/

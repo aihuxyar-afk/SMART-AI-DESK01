@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Bundled 100% Offline Uyghur TrueType Font Pairing — Alp Esliye v4.20
+ * Zero external CDNs; resolved cleanly for Web, Windows (.exe), and Android (.apk).
+ */
+@font-face {
+  font-family: 'Alp Esliye Local';
+  src: url('/fonts/AlpEsliye-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Alp Esliye Local';
+  src: url('/fonts/AlpEsliye-Bold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Alp Esliye Local';
+  src: url('/fonts/AlpEsliye-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --font-uyghur:
+      'Alp Esliye Local', 'UKIJ Tuz', 'Alkatip Tor', 'ALKATIP Basma', 'Microsoft Uighur', sans-serif;
+    color-scheme: light;
+  }
+
+  .dark {
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    font-family: var(--font-uyghur);
+    font-synthesis: none;
+    font-feature-settings: "calt" 1, "rlig" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: #f3f7fb;
+    color: #0f172a;
+    margin: 0;
+  }
+
+  .dark body {
+    background-color: #09101e;
+    color: #f1f5f9;
+  }
+}
+
+.uyghur-prose {
+  line-height: 1.85;
+  font-feature-settings: "calt" 1, "rlig" 1;
+  text-rendering: optimizeLegibility;
+  unicode-bidi: plaintext;
+  overflow-wrap: break-word;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}

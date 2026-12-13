@@ -1,0 +1,6 @@
+{
+  "name": "SMART AI DESK — UyghurAI",
+  "description": "كۆپ تىللىق ھۆججەت ئوقۇش، مەنبەلىك سوئال-جاۋاب، يىغىنچاقلاش، تەرجىمە ۋە ئۆگىنىش ياردەمچىسى (UyghurAI)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
